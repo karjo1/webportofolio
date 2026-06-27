@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Sukarjo</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Portofolio Sukarjo">
+        <span class="logo">S</span>
+        <span>Sukarjo</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi">
+        <a href="#home" data-nav>Home</a>
+        <a href="#about" data-nav>About</a>
+        <a href="#skills" data-nav>Skills</a>
+        <a href="#projects" data-nav>Projects</a>
+        <a href="#contact" data-nav>Contact</a>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-label="Buka menu" data-toggle="menu">
+        Menu
+      </button>
+    </div>
+
+    <div class="container">
+      <div class="mobile-menu" aria-label="Menu mobile">
+        <a href="#home" data-nav>Home</a>
+        <a href="#about" data-nav>About</a>
+        <a href="#skills" data-nav>Skills</a>
+        <a href="#projects" data-nav>Projects</a>
+        <a href="#contact" data-nav>Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section class="hero" id="home" data-section="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge"><span class="dot"></span> Personal Portfolio Website</div>
+          <div class="wave-bg" aria-hidden="true"></div>
+          <h1>
+            Hi, saya <span class="grad-text">Sukarjo</span>.<br />
+            Saya membangun web yang responsif & rapi.
+          </h1>
+          <p class="lead">
+            Berfokus pada pengembangan front-end dengan HTML, CSS, dan JavaScript.
+            Buatlah proyek terbaikmu—mulai dari ide, desain, sampai implementasi.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">Lihat Projects</a>
+            <a class="btn" href="#contact">Kontak Saya</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Info singkat">
+          <div class="profile">
+            <div class="avatar" role="img" aria-label="Foto Profil">
+              <!-- Ganti src ini dengan foto profil kamu -->
+<img src="./image/gambar 1.jpg" alt="Foto Profil Sukarjo" />
+            </div>
+            <h3>Sukarjo</h3>
+            <p>Mahasiswa • Front-End Developer</p>
+            <div class="socials" aria-label="Media sosial">
+              <a class="chip" href="#contact">Email</a>
+              <a class="chip" href="#projects">GitHub</a>
+              <a class="chip" href="#projects">LinkedIn</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" data-section="about">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>About Me</h2>
+            <p>Perkenalan singkat tentang diri dan tujuan saya dalam membangun website.</p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3 style="font-size:16px;">Profil</h3>
+            <p style="color:var(--muted); margin-top:8px;">
+              Saya adalah mahasiswa yang tertarik pada pengembangan web modern.
+              Saya menyukai desain yang bersih, performa yang baik, dan pengalaman pengguna yang jelas.
+            </p>
+            <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Responsive UI</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 style="font-size:16px;">Tujuan</h3>
+            <p style="color:var(--muted); margin-top:8px;">
+              Membangun portofolio yang menunjukkan kemampuan dan perkembangan saya.
+              Setiap proyek saya kerjakan dengan struktur kode yang rapi dan mudah dipahami.
+            </p>
+            <p class="helper" style="margin-top:12px;">
+              Tips: ganti teks dan link sesuai profil kamu.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" data-section="skills">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>Skills</h2>
+            <p>Daftar kemampuan yang saya pelajari dan aplikasikan pada proyek-proyek.</p>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill">
+            <div class="top">
+              <div class="icon">⚡</div>
+              <span class="tag">Basic</span>
+            </div>
+            <h4>HTML</h4>
+            <p>Struktur halaman dan semantic tag.</p>
+          </div>
+
+          <div class="skill">
+            <div class="top">
+              <div class="icon">🎨</div>
+              <span class="tag">Intermediate</span>
+            </div>
+            <h4>CSS</h4>
+            <p>Layout, responsive, dan styling modern.</p>
+          </div>
+
+          <div class="skill">
+            <div class="top">
+              <div class="icon">🧠</div>
+              <span class="tag">Intermediate</span>
+            </div>
+            <h4>JavaScript</h4>
+            <p>Interaksi UI dan validasi sederhana.</p>
+          </div>
+
+          <div class="skill">
+            <div class="top">
+              <div class="icon">📱</div>
+              <span class="tag">Responsive</span>
+            </div>
+            <h4>UI/UX</h4>
+            <p>Navigation jelas, tampilan rapi.</p>
+          </div>
+
+          <div class="skill">
+            <div class="top">
+              <div class="icon">🧩</div>
+              <span class="tag">Clean</span>
+            </div>
+            <h4>Struktur Kode</h4>
+            <p>Penulisan terstruktur dan mudah dirawat.</p>
+          </div>
+
+          <div class="skill">
+            <div class="top">
+              <div class="icon">🚀</div>
+              <span class="tag">Performance</span>
+            </div>
+            <h4>Optimasi</h4>
+            <p>Ringan, responsif, dan cepat diakses.</p>
+          </div>
+
+          <div class="skill">
+            <div class="top">
+              <div class="icon">🔗</div>
+              <span class="tag">Integration</span>
+            </div>
+            <h4>Integrasi UI</h4>
+            <p>Component dan layout konsisten.</p>
+          </div>
+
+          <div class="skill">
+            <div class="top">
+              <div class="icon">✅</div>
+              <span class="tag">Quality</span>
+            </div>
+            <h4>Testing</h4>
+            <p>Uji mobile dan pengecekan fungsionalitas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" data-section="projects">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>Portfolio / Projects</h2>
+            <p>Berikut minimal 5 proyek/karya. Ganti judul, deskripsi, dan link sesuai project kamu.</p>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project">
+            <div class="thumb">
+              <img src="./image/gambar 2.jpeg" alt="Saung Qur'an" />
+            </div>
+            <h3>Saung Qur'an</h3>
+            <p>Sistem informasi untuk kegiatan belajar mengajar, jadwal, dan pendaftaran santri.</p>
+            <div class="meta">
+              <span class="tag">Web App</span>
+              <span class="tag">UI</span>
+              <span class="tag">Responsif</span>
+            </div>
+          </article>
+
+          <article class="card project">
+            <div class="thumb">
+              <img src="./image/gambar 2.jpeg" alt="Website Talqin Al-Qur'an" />
+            </div>
+            <h3>Talqin</h3>
+            <p>Website Talqin – Website untuk pembelajaran talqin Al-Qur'an, materi, jadwal, dan pengelolaan peserta.</p>
+            <div class="meta">
+              <span class="tag">Pembelajaran</span>
+              <span class="tag">Materi</span>
+              <span class="tag">Jadwal</span>
+            </div>
+          </article>
+
+          <article class="card project">
+            <div class="thumb">
+              <img src="./image/gambar 4.jpg" alt="Website Produksi" />
+            </div>
+            <h3>Produksi</h3>
+            <p>Website Produksi – Sistem untuk mengelola data produksi, stok bahan baku, hasil produksi, dan laporan.</p>
+            <div class="meta">
+              <span class="tag">Produksi</span>
+              <span class="tag">Stok Bahan</span>
+              <span class="tag">Laporan</span>
+            </div>
+          </article>
+
+          <article class="card project">
+            <div class="thumb">
+              <img src="./image/gambar 5.jpg" alt="Website Penjualan POS" />
+            </div>
+            <h3>Penjualan (POS)</h3>
+            <p>Sistem untuk mengelola transaksi penjualan, data pelanggan, stok barang, dan laporan penjualan.</p>
+            <div class="meta">
+              <span class="tag">POS</span>
+              <span class="tag">Transaksi</span>
+              <span class="tag">Laporan</span>
+            </div>
+          </article>
+
+          <article class="card project">
+            <div class="thumb">
+              <img src="./image/gambar 6.jpg" alt="Inventaris Gudang" />
+            </div>
+            <h3>Inventaris Gudang</h3>
+            <p>Sistem untuk mencatat barang masuk, barang keluar, stok gudang, dan laporan inventaris.</p>
+            <div class="meta">
+              <span class="tag">Inventaris</span>
+              <span class="tag">Stok Gudang</span>
+              <span class="tag">Laporan</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" data-section="contact">
+      <div class="container">
+        <div class="section-title">
+          <div>
+            <h2>Contact</h2>
+            <p>Kirim pesan singkat. (Demo form: pesan tidak terkirim ke server, hanya validasi UI.)</p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3 style="font-size:16px;">Info Kontak</h3>
+            <p style="color:var(--muted); margin-top:8px;">
+              Kamu bisa mengganti email dan sosial media sesuai kebutuhan.
+            </p>
+            <div style="margin-top:14px; display:grid; gap:10px;">
+              <div class="helper"><b>Email:</b> sukarjo1105@gmail.com</div>
+              <div class="helper"><b>Lokasi:</b> Indonesia</div>
+              <div class="helper"><b>Respons:</b> 1-2 hari kerja</div>
+            </div>
+
+            <div style="margin-top:18px; display:flex; gap:10px; flex-wrap:wrap;">
+              <a class="btn" href="#projects">Lihat Projects</a>
+              <a class="btn" href="#about">Tentang Saya</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <form class="form" id="contactForm">
+              <div class="field">
+                <label for="name">Nama</label>
+                <input id="name" name="name" type="text" placeholder="Masukkan nama" required />
+              </div>
+
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="contoh@mail.com" required />
+              </div>
+
+              <div class="field">
+                <label for="message">Pesan</label>
+                <textarea id="message" name="message" placeholder="Tulis pesan kamu..." required></textarea>
+              </div>
+
+              <div class="helper" id="formNote">
+                Dengan mengirim form, kamu setuju data digunakan untuk keperluan komunikasi.
+              </div>
+
+              <button class="btn primary" type="submit">Kirim Pesan</button>
+              <div class="helper" id="formResult" aria-live="polite" style="min-height:18px;"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container row">
+      <div>© <span id="year"></span> Sukarjo. All rights reserved.</div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a class="chip" href="#home">Kembali ke atas</a>
+        <a class="chip" href="#projects">Projects</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js"></script>
+  <script>
+    // Tiny form UX (no backend)
+    const form = document.getElementById('contactForm');
+    const result = document.getElementById('formResult');
+    const year = document.getElementById('year');
+    if(year) year.textContent = new Date().getFullYear();
+
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const message = form.message.value.trim();
+
+      if(!name || !email || !message){
+        result.textContent = 'Lengkapi semua field terlebih dahulu.';
+        result.style.color = '#FCA5A5';
+        return;
+      }
+
+      result.textContent = `Terima kasih, ${name}! Pesan kamu siap dikirim (demo).`;
+      result.style.color = '#86EFAC';
+      form.reset();
+    });
+  </script>
+</body>
+</html>
+
